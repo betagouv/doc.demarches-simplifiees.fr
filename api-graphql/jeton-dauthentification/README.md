@@ -14,9 +14,7 @@ Connectez-vous avec votre compte administrateur et cliquez sur _Voir mon profil_
 
 ## Comment créer un jeton ?&#x20;
 
-Cliquez sur le bouton _Créer et afficher un nouveau jeton_.&#x20;
-
-<figure><img src="../../.gitbook/assets/Screenshot 2023-12-01 at 11.04.14 AM.png" alt=""><figcaption><p>comment crééer un jeton</p></figcaption></figure>
+Cliquez sur le bouton _Créer un nouveau jeton_, puis suivez les trois étapes : nom, autorisations et sécurité.
 
 {% hint style="warning" %}
 Attention, le jeton n'est affiché qu'à la création !&#x20;
@@ -24,18 +22,24 @@ Attention, le jeton n'est affiché qu'à la création !&#x20;
 
 ## Comment fonctionnent les jetons ?
 
-Les jetons peuvent être configurés pour :&#x20;
+Un jeton accède à **toutes vos démarches**, présentes et futures, ou à **certaines d'entre elles**. Dans ce second cas, la case _Inclure aussi les futurs clones de ces démarches_, cochée par défaut, y ajoute leurs clones à venir. Le jeton est en lecture seule, ou en lecture et écriture.
 
-### Accéder en lecture et/ou écriture à **toutes les démarches** de l'administrateur ayant généré le jeton
+<!--screenshot
+{
+  "url": "/admin/api_tokens/autorisations",
+  "date": "2026-12-01",
+  "viewport": "960x900",
+  "steps": ["fill:Nom du jeton:Tableau de bord", "click:Continuer", "check:certaines de mes démarches", "select:deux démarches", "check:de lire uniquement"],
+  "preconditions": "Administrateur de deux démarches publiées.",
+  "replaced": "Screenshot 2023-12-01 at 11.04.51 AM.png, Screenshot 2023-12-01 at 11.05.24 AM.png",
+  "data_sensitivity": false
+}
+-->
 
-<figure><img src="../../.gitbook/assets/Screenshot 2023-12-01 at 11.04.51 AM.png" alt=""><figcaption><p>exemple d'un jeton qui donne accès à toutes les démarches de l'administrateur</p></figcaption></figure>
-
-### Accéder en lecture et/ou écriture uniquement à une liste fermée des démarches de l'administrateur ayant généré le jeton&#x20;
-
-<figure><img src="../../.gitbook/assets/Screenshot 2023-12-01 at 11.05.24 AM.png" alt=""><figcaption><p>exemple d'un jeton qui donne accès à certaines démarches de l'administrateur</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/api-jetons-creation-autorisations.png" alt="Étape « Autorisations » de la création d'un jeton"><figcaption><p>Un jeton limité à deux démarches et à leurs futurs clones, en lecture seule</p></figcaption></figure>
 
 {% hint style="info" %}
-Pour des raisons de sécurité, nous recommandons l'usage de ce type de jeton qui restreint l'accès aux démarches nécessaires.&#x20;
+Pour des raisons de sécurité, nous recommandons de limiter le jeton aux démarches nécessaires, et à la lecture seule quand elle suffit.
 {% endhint %}
 
 ### Restreindre l'accès par adresse IP
@@ -50,6 +54,8 @@ Vous pouvez ajuster les plages autorisées à tout moment depuis la page d'édit
 {% hint style="info" %}
 Tous les jetons créés à partir du 1er juillet 2026 doivent avoir une restriction par IP. Les jetons créés avant ne sont pas concernés jusqu'à leur expiration.
 {% endhint %}
+
+Pour renouveler un jeton, le partager avec vos collègues ou reprendre celui d'un collègue, voir [Gérer les jetons](gerer-les-jetons.md).
 
 ## Comment utiliser le jeton ?
 

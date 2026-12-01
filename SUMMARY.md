@@ -44,6 +44,7 @@
   * [Premiers pas : tester l'API avec un client GraphQL](api-graphql/premiers-pas-client-graphql.md)
   * [Point d'entrée et Schéma GraphQL](api-graphql/point-dentree-et-schema-graphql.md)
   * [Jeton d'authentification](api-graphql/jeton-dauthentification/README.md)
+    * [Gérer les jetons](api-graphql/jeton-dauthentification/gerer-les-jetons.md)
     * [Problèmes fréquents](api-graphql/jeton-dauthentification/problemes-frequents.md)
   * [Les queries](api-graphql/les-queries/README.md)
     * [getDemarche](api-graphql/les-queries/getdemarche.md)
