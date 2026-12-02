@@ -1,0 +1,138 @@
+---
+description: Récupérer les versions du formulaire par démarche
+---
+
+# getDemarcheDescriptor
+
+Lors de son cycle de vie, un administrateur d'une démarche peut publier une nouvelle version du formulaire (ex, ajout d'un champ au formulaire).
+
+Les dossiers créés à partir de ce moment auront donc la dernière version du formulaire de la démarche.
+
+Cependant les anciens dossiers (accepté/refusé ou classé sans suite) eux ne changent pas de version (ex : on ne va pas demander à un usager de mettre à jour son dossier si celui-ci a été accepté).
+
+getDemarcheDescriptor (et toutes les notions de champDescriptor) permet de mapper un champ à son descripteur de champ de manière fiable. En somme :
+
+* Toutes les versions d'une démarche (au travers des objets `Revision` : [https://demarche.numerique.gouv.fr/graphql/schema/types/Revision](https://demarche.numerique.gouv.fr/graphql/schema/types/Revision)).
+* Une `Revision` porte le schéma de données des dossiers déposés lorsque la démarche était sur cette version. Vous trouverez donc la liste des champs et des annotations sur la révision cf : [https://demarche.numerique.gouv.fr/graphql/schema/types/ChampDescriptor](https://demarche.numerique.gouv.fr/graphql/schema/types/ChampDescriptor)
+* Les champs et annotations des dossiers de la démarche `(data.demarche.dossiers.champs[].champDescriptorId)` correspondent à l'une des Revision de la démarche `data.demarche.revisions[].champDescriptors[].id`
+
+## Query pour demander le descriptif d'une démarche
+
+Vous pouvez aussi récupérer la description d'une démarche via le endpoint getDemarcheDescriptor
+
+```graphql
+
+  query getDemarcheDescriptor(
+    $demarche: FindDemarcheInput!
+    $includeRevision: Boolean = false
+    $includeService: Boolean = false
+  ) {
+    demarcheDescriptor(demarche: $demarche) {
+      ...DemarcheDescriptorFragment
+    }
+  }
+
+  fragment ServiceFragment on Service {
+    nom
+    siret
+    organisme
+    typeOrganisme
+  }
+
+
+  fragment DemarcheDescriptorFragment on DemarcheDescriptor {
+    id
+    number
+    title
+    description
+    state
+    declarative
+    dateCreation
+    datePublication
+    dateDerniereModification
+    dateDepublication
+    dateFermeture
+    notice { url }
+    deliberation { url }
+    demarcheURL
+    cadreJuridiqueURL
+    service @include(if: $includeService) {
+      ...ServiceFragment
+    }
+    revision @include(if: $includeRevision) {
+      ...RevisionFragment
+    }
+  }
+
+  fragment RevisionFragment on Revision {
+    id
+    datePublication
+    champDescriptors {
+      ...ChampDescriptorFragment
+      ... on RepetitionChampDescriptor {
+        champDescriptors {
+          ...ChampDescriptorFragment
+        }
+      }
+    }
+    annotationDescriptors {
+      ...ChampDescriptorFragment
+      ... on RepetitionChampDescriptor {
+        champDescriptors {
+          ...ChampDescriptorFragment
+        }
+      }
+    }
+  }
+
+  fragment ChampDescriptorFragment on ChampDescriptor {
+    __typename
+    id
+    label
+    description
+    required
+    ... on DropDownListChampDescriptor {
+      options
+      otherOption
+    }
+    ... on MultipleDropDownListChampDescriptor {
+      options
+    }
+    ... on LinkedDropDownListChampDescriptor {
+      options
+    }
+    ... on PieceJustificativeChampDescriptor {
+      fileTemplate {
+        ...FileFragment
+      }
+    }
+    ... on ExplicationChampDescriptor {
+      collapsibleExplanationEnabled
+      collapsibleExplanationText
+    }
+  }
+
+  fragment FileFragment on File {
+    __typename
+    filename
+    contentType
+    checksum
+    byteSize: byteSizeBigInt
+    url
+    createdAt
+  }
+
+```
+
+### Variables pour récupérer les descripteurs d'une démarche :
+
+```graphql
+{
+  "query": <query>,
+  "operationName": "getDemarcheDescriptor",
+  "variables": {
+    "includeRevision": true, 
+    {"demarche": { "number":64482 }, "includeRevision": true }
+  }
+}
+```

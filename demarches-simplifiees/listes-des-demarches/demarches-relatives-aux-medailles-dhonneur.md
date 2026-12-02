@@ -1,0 +1,50 @@
+---
+description: >-
+  Retrouvez sur cette page les démarches relatives aux demandes de médailles
+  d'honneur
+---
+
+# Démarches relatives aux médailles d'honneur
+
+### 1. Médaille d'honneur du travail :
+
+### **Formulaire nationale : vous pouvez déposer une demande en cliquant sur ce lien :** [https://demarche.numerique.gouv.fr/commencer/mhtravail](https://demarche.numerique.gouv.fr/commencer/mhtravail)
+
+### 2. Médaille d'honneur régionale, départementale ou communale - Collectivités
+
+Vous pouvez déposer une demande en cliquant sur ce lien : [https://demarche.numerique.gouv.fr/commencer/mhrdc](https://demarche.numerique.gouv.fr/commencer/mhrdc)
+
+### 3. Médaille d'honneur agricole employeur/salarié (hors Hérault)
+
+Vous pouvez déposer une demande en cliquant sur ce lien : [https://demarche.numerique.gouv.fr/commencer/mhagricole](https://demarche.numerique.gouv.fr/commencer/mhagricole)
+
+### 4. Médaille d'honneur du travail agricole (Hérault)
+
+Vous pouvez déposer une demande en cliquant sur ce lien : [https://demarche.numerique.gouv.fr/commencer/a5b39f24-b91b-4eab-8b8f-5cf0b6ffcd9d](https://demarche.numerique.gouv.fr/commencer/a5b39f24-b91b-4eab-8b8f-5cf0b6ffcd9d)
+
+### 5. Médaille d'honneur du travail employeur/salarié (Haute -Marne)
+
+Vous pouvez déposer une demande en cliquant sur ce lien : [https://demarche.numerique.gouv.fr/commencer/mhtravail](https://demarche.numerique.gouv.fr/commencer/mhtravail)
+
+### 6. Médaille d'honneur Régionale, Départementale ou Communale - Collectivités (Haute-Marne)
+
+Vous pouvez déposer une demande en cliquant sur ce lien : [https://demarche.numerique.gouv.fr/commencer/mhrdc](https://demarche.numerique.gouv.fr/commencer/mhrdc)
+
+### 7. Médaille d'honneur agricole employeur/salarié (Haute- Marne)
+
+Vous pouvez déposer une demande en cliquant sur ce lien : [https://demarche.numerique.gouv.fr/commencer/mhagricole](https://demarche.numerique.gouv.fr/commencer/mhagricole)
+
+{% hint style="info" %}
+Pour le **département de la Côte d'Or (21)**, les demandes de médailles sont **à envoyer par courrier ou par mail** à l'adresse : [ddets-medaille-du-travail@cote-dor.gouv.fr](mailto:ddets-medaille-du-travail@cote-dor.gouv.fr) .
+
+<br>
+{% endhint %}
+
+{% hint style="info" %}
+Pour le **département de la Vendée (85)**, les demandes de médailles d'honneur du travail doivent être **exclusivement adressées par voie papier à la sous-préfecture des Sables-d'Olonne**. Aucune demande en ligne ne sera prise en compte .
+
+Pour plus d'informations : [https://www.vendee.gouv.fr/contacts-r51.html](https://www.vendee.gouv.fr/contacts-r51.html)
+
+54, avenue Georges Pompidou\
+CS 90400 - 85109 Les Sables-d'Olonne Cedex
+{% endhint %}

@@ -1,0 +1,22 @@
+---
+description: >-
+  Vous trouverez ci-dessous les liens vers les démarches déployées par le
+  Tribunal judiciaire de Lille. Pour y accéder, il vous suffit de cliquer sur
+  l'intitulé de la démarche concernée.
+---
+
+# Démarches relatives aux Tribunal judiciaire de Lille
+
+### Tribunal pour enfants de Lille :
+
+[**Prise de rendez-vous pour consulter une procédure d'assistance éducative**](https://demarche.numerique.gouv.fr/commencer/demande-de-rendez-vous-pour-consulter-une-procedur)
+
+### SAUJ :
+
+[**Demande de certificat de non appel et de copie de jugement**](https://demarche.numerique.gouv.fr/commencer/demande-de-certificat-de-non-appel-et-de-copie-de-)
+
+[**Consultation du casier judiciaire**](https://demarche.numerique.gouv.fr/commencer/consultation-du-casier-judiciaire)
+
+### Greffe correctionnel :
+
+[**Demande de restitution de titre d'identité (passeport/CNI/titre de séjour)**](https://demarche.numerique.gouv.fr/commencer/demande-de-restitution-de-titre-d-identite-passepo)
