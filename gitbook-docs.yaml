@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Documentation de demarche.numerique.gouv.fr
+  structure:
+    - type: space
+      key: space-1
+      title: Documentation de demarche.numerique.gouv.fr
+      path: demarches-simplifiees
+      default: true
+      content:
+        directory: ./demarches-simplifiees
