@@ -2,6 +2,8 @@
 description: "Cette page présente l'objectif de demarche.numerique.gouv.fr\_: la dématérialisation des procédures."
 ---
 
+> ⚠️ Ce dépôt est archivé. La documentation de demarche.numerique.gouv.fr est maintenue sur [demarche-numerique/doc.demarche.numerique.gouv.fr](https://github.com/demarche-numerique/doc.demarche.numerique.gouv.fr).
+
 # Généralités
 
 « Démarche numérique » permet de dématérialiser des démarches administratives grâce à un générateur de formulaires et une plateforme d'instruction de dossiers. Il s'agit d'une application en ligne prête à l'emploi développée, hébergée et maintenue par la Direction Interministérielle du Numérique (DINUM), mise à disposition de l'ensemble des organismes publics. Elle est interconnectée à de nombreux services de l'État, notamment FranceConnect, API Entreprise, API Géo et BAN.
